@@ -1,0 +1,38 @@
+﻿tema,cifra,valor,unidad
+Datos,"Razón de gasto socio sobre no socio, base original",0.1125337423007389,veces
+Datos,"Razón de gasto socio sobre no socio, base limpia",2.0645132933301666,veces
+Datos,Registros en la bitácora de limpieza,24.0,registros
+Datos,Error medio entre la caja limpia y la agencia,0.00026005046207799333,proporción
+RFM,Clientes buenos sobre el total de clientes,0.26071428571428573,proporción
+RFM,Venta que explican los clientes buenos,0.4878117001108131,proporción
+RFM,Descuento del programa que reciben los clientes buenos,0.6394351387500374,proporción
+RFM,Clientes valiosos que el score deja fuera de bueno,412.0,clientes
+CLV,CLV promedio de un cliente bueno,217364.62140997968,CLP
+CLV,CLV promedio de un cliente en peligro,2742.1160308354147,CLP
+CLV,CLV total en el escenario pesimista,149021807.26699817,CLP
+CLV,CLV total en el escenario optimista,428243299.7269445,CLP
+Consumidor,Importancia de puntos y descuentos en socios,4.045226130653266,escala 1 a 7
+Consumidor,Importancia de puntos y descuentos en no socios,4.239043824701195,escala 1 a 7
+Consumidor,Valor p de esa diferencia (Kruskal-Wallis),0.8196018510543528,p
+Consumidor,NPS de los clientes,32.44444444444444,puntos
+Personas,CLV que concentran los habituales de oficina,0.5513968404406192,proporción
+Personas,Descuento que reciben los habituales de oficina,0.7112686223607256,proporción
+Personas,CLV de los dormidos,0.017979990354442147,proporción
+Fuentes,CLV/CAC marginal de Google Maps local,4.873018733424609,veces
+Fuentes,"Conversiones de último clic de marca, directo, orgánico y push",0.9956148364699433,proporción
+Programa,Compras de los socios antes de inscribirse frente al control,3.193995967349983,veces
+Programa,Efecto del programa en la frecuencia (DiD),0.04172174996592334,proporción
+Programa,Efecto del programa en el margen por socio al mes (DiD),-655.196210967352,CLP
+Programa,Compras de socios con descuento que habrían ocurrido igual,0.9584936277993875,proporción
+Gerencia,Pérdida anual de margen al duplicar el descuento,-8618700.0,CLP
+Gerencia,Pérdida anual de margen al inscribir a todos,-6929937.0,CLP
+Propuestas,"Cambio de margen del primer año con las propuestas, base",4363101.975615366,CLP
+Propuestas,"Cambio de margen del primer año con las propuestas, pesimista",-644244.4514725974,CLP
+Propuestas,"Cambio de margen del primer año con las propuestas, optimista",10879818.06893431,CLP
+Propuestas,"Cambio de margen del rediseño y Google Maps juntos, base",3360404.185800509,CLP
+Propuestas,"Cambio de margen del rediseño y Google Maps juntos, pesimista",788607.6643782526,CLP
+Propuestas,Parte del total base que explican el rediseño y Google Maps,0.7701869460262987,proporción
+Plan,Altas esperadas a CAC marginal,126.9644003560513,clientes
+Plan,Altas esperadas a CAC promedio,236.60971923831534,clientes
+Plan,"Efecto mínimo detectable en el margen del experimento del rediseño, en seis meses con ajuste por período previo",0.09750299084596653,proporción
+Plan,Potencia del experimento del rediseño para el efecto esperado,0.7636445692161109,proporción

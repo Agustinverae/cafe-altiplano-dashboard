@@ -1,0 +1,11 @@
+﻿propuesta,parámetro,Pesimista,Base,Optimista,origen
+Rescate y Google Maps,fracción del primer año con margen de un cliente nuevo,0.5009259259259259,0.5009259259259259,0.5009259259259259,"Dato, según el mes de alta de los clientes de 2024 y 2025"
+Rediseño de Altiplano+,cambio de frecuencia de los socios,-0.044029138296133474,-0.02086087498296167,0.02,"En el pesimista y el base, la mitad del límite superior del IC90 y del efecto DiD del 10 % (sección 9), con signo negativo. En el optimista, +2 % por el beneficio de rapidez, que es un supuesto"
+Rediseño de Altiplano+,costo anual de los beneficios de rapidez (MM CLP),1.5,1.0,0.5,"Supuesto del grupo, porque el caso no trae costos. La app ya recibe el 26 % de los pedidos para retiro, así que el costo es ajustarla y ordenar el retiro en los locales. El base equivale al presupuesto anual de push y email del plan"
+Activar ocasionales de ticket alto,alza de frecuencia del grupo,0.03,0.1,0.2,Supuesto sin precedente en los datos. El 10 % plano logró cerca de 4 % en los habituales
+Activar ocasionales de ticket alto,costo del beneficio (% del precio de las visitas adicionales),0.25,0.15,0.1,"Supuesto de una cortesía cada cuatro visitas adicionales, a costo variable (k ≈ 36 % del precio)"
+Activar ocasionales de ticket alto,fuga como % de las visitas base que también reciben beneficio,0.1,0.05,0.02,Supuesto
+Rescate a los 30 días,pp de los 'nunca vuelven' que se recuperan,0.1,0.2,0.3,Supuesto por validar con una prueba A/B
+Rescate a los 30 días,valor de un rescatado frente a un cliente que vuelve tarde solo,0.4,0.6,0.8,Supuesto de que el rescatado vale menos que quien vuelve por iniciativa propia
+Rescate a los 30 días,incentivo (% del precio de una compra),0.25,0.2,0.15,Supuesto de diseño
+Presupuesto a Google Maps,"clientes por 100 mil CLP (Maps, TikTok e influencers)",IC90 desfavorable,pendiente estimada,IC90 favorable,Bootstrap de la respuesta semanal de cada medio

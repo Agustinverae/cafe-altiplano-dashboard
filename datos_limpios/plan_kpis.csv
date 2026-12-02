@@ -1,0 +1,10 @@
+﻿KPI,Definición,Meta 2026,Frecuencia,Fuente
+CAC por fuente (CRM),Gasto del medio ÷ altas del CRM con esa fuente,Maps hasta 25.297 y Meta hasta 31.186,Mensual,CRM y agencia
+CLV/CAC por fuente,CLV de la fuente (sección 4) ÷ CAC,≥ 3 en Maps y ≥ 1 en todo medio pagado,Trimestral,CRM y caja
+Margen por socio inscrito al mes (rediseño),"(Venta neta − k × venta bruta) de los socios ÷ meses de socio inscrito, incluidos los que no compran",Subir ≥ 5 % sobre 5.047 CLP por socio inscrito al mes (2025),Mensual,Caja
+Frecuencia de los socios (resguardo del rediseño),Compras al mes de socios inscritos,No caer más de 4 % frente al grupo de control del experimento,Mensual,Caja
+Frecuencia de ocasionales de ticket alto,Compras al mes del grupo,"+10 % frente al control (1,14 hoy)",Mensual,Caja
+Segunda compra en 60 días de nuevos sin retorno a los 30,% del grupo objetivo que vuelve,+20 pp frente al control (hoy el 75 % vuelve en algún momento),Mensual,Caja
+Altas en zonas con y sin vía pública (geográfico),DiD de altas por local entre zonas de prueba y de control,Decidir en septiembre de 2026 y seguir si la DiD es positiva con IC90,Al cierre de cada ola,CRM
+Efecto del push (holdout),Compras al mes con push frente al holdout sin push,Mantener el gasto solo si la diferencia es positiva,Trimestral,Caja
+% de recompras en las conversiones de último clic,Control de la lectura web,"Solo seguimiento, no se usa para decidir",Mensual,Web y CRM

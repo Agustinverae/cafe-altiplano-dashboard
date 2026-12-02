@@ -1,0 +1,8 @@
+﻿clave,valor
+var_PC1,0.43160831070101535
+var_PC2,0.39849187530630853
+r_dist_pca2d,0.9966783344888046
+stress_mds,0.10561331763694215
+competidor_cercano,Starmont
+eje1,precio · app_y_beneficios (+)  ↔  ambiente · calidad_cafe (−)
+eje2,app_y_beneficios · calidad_cafe (+)  ↔  rapidez · precio (−)

@@ -1,0 +1,601 @@
+﻿id_encuesta,cliente_id,es_cliente,edad,region,importancia_precio,importancia_calidad_cafe,importancia_rapidez,importancia_ambiente_para_trabajar,importancia_cercania_oficina,importancia_puntos_y_descuentos,importancia_opciones_saludables,importancia_cafe_de_especialidad,frecuencia_declarada,canal_donde_se_informa,nps_0a10,tipo_respuesta
+E0000,7A-12237,1,26,RM,3,5,5,2,7,2,3,3,semanal o más,Vía pública,8.0,valida
+E0001,7A-10113,1,43,RM,1,6,1,7,3,4,4,7,semanal o más,Instagram,8.0,valida
+E0002,7A-11178,1,27,RM,6,4,3,2,5,6,2,2,mensual,Radio/TV,10.0,valida
+E0003,7A-12036,1,48,RM,4,3,2,6,2,3,4,5,trimestral,Vía pública,7.0,valida
+E0004,7A-11743,1,38,RM,5,6,2,6,3,4,3,6,trimestral,Recomendación,8.0,valida
+E0005,7A-11904,1,28,RM,3,4,5,1,7,4,2,5,semanal o más,TikTok,10.0,valida
+E0006,7A-11295,1,49,RM,3,4,1,7,3,3,5,6,trimestral,Vía pública,6.0,valida
+E0007,7A-11639,1,22,RM,4,6,3,6,4,1,5,6,mensual,Google,8.0,valida
+E0008,7A-10499,1,49,Valparaíso,3,7,4,6,3,3,5,7,mensual,Email/WhatsApp,10.0,valida
+E0009,7A-12424,1,37,Valparaíso,4,4,2,6,1,3,5,6,semanal o más,Vía pública,10.0,valida
+E0010,7A-11858,1,30,RM,3,6,3,6,4,3,5,4,mensual,Instagram,7.0,valida
+E0011,7A-11096,1,28,RM,5,4,7,3,5,5,3,4,semanal o más,Instagram,8.0,valida
+E0012,7A-10143,1,33,RM,7,3,4,2,3,7,3,1,semanal o más,Email/WhatsApp,9.0,valida
+E0013,7A-10396,1,35,RM,5,6,7,2,7,4,3,5,semanal o más,Vía pública,9.0,valida
+E0014,7A-11773,1,18,Valparaíso,4,6,2,4,4,2,3,5,semanal o más,Vía pública,8.0,valida
+E0015,7A-12340,1,28,RM,3,7,5,3,7,2,3,5,semanal o más,Vía pública,9.0,valida
+E0016,7A-10139,1,26,RM,2,7,3,7,5,4,7,7,mensual,Instagram,8.0,valida
+E0017,7A-10358,1,26,RM,5,3,6,2,4,7,4,3,mensual,Recomendación,9.0,valida
+E0018,7A-10275,1,46,RM,2,7,1,7,1,3,6,4,trimestral,Google,7.0,valida
+E0019,7A-10539,1,38,RM,4,4,6,3,7,4,3,5,trimestral,TikTok,8.0,valida
+E0020,7A-10067,1,23,RM,1,6,4,7,2,3,5,7,mensual,TikTok,9.0,valida
+E0021,7A-11848,1,38,RM,7,2,4,5,3,7,3,1,mensual,Google,6.0,valida
+E0022,7A-10520,1,18,RM,4,7,4,6,5,4,5,5,mensual,Email/WhatsApp,10.0,valida
+E0023,7A-11780,1,31,RM,4,4,7,3,7,4,5,3,semanal o más,TikTok,7.0,valida
+E0024,7A-11838,1,26,Valparaíso,3,5,4,7,1,3,5,6,semanal o más,Radio/TV,5.0,valida
+E0025,7A-10461,1,25,RM,4,5,7,3,7,4,5,5,semanal o más,Vía pública,10.0,valida
+E0026,7A-11915,1,18,RM,7,2,3,3,5,7,5,1,mensual,Email/WhatsApp,5.0,valida
+E0027,7A-11240,1,40,RM,5,4,3,4,1,3,5,6,trimestral,Radio/TV,10.0,valida
+E0028,7A-11921,1,34,RM,5,4,5,2,7,6,4,3,semanal o más,Email/WhatsApp,8.0,valida
+E0029,7A-10274,1,23,RM,4,5,7,2,7,2,4,4,semanal o más,TikTok,9.0,valida
+E0030,7A-10755,1,40,RM,4,5,3,6,3,3,5,5,trimestral,TikTok,6.0,valida
+E0031,7A-11463,1,35,RM,2,5,3,7,4,5,7,5,mensual,Instagram,9.0,valida
+E0032,7A-11471,1,29,RM,7,4,4,4,3,7,4,1,semanal o más,Google,7.0,valida
+E0033,7A-11391,1,23,Valparaíso,7,3,3,2,4,6,2,2,mensual,Email/WhatsApp,10.0,valida
+E0034,7A-10476,1,25,RM,2,5,3,7,3,5,5,4,1-2 veces al año,Vía pública,9.0,valida
+E0035,7A-12102,1,31,RM,4,5,7,2,6,4,4,5,semanal o más,Google,9.0,valida
+E0036,7A-10027,1,33,RM,3,5,6,2,7,4,3,3,semanal o más,Google,5.0,valida
+E0037,7A-12080,1,39,RM,6,6,6,4,7,5,1,3,semanal o más,Radio/TV,8.0,valida
+E0038,7A-10011,1,36,RM,4,7,5,7,4,2,2,3,semanal o más,Radio/TV,10.0,valida
+E0039,7A-11133,1,30,RM,4,6,6,3,6,4,3,3,semanal o más,Email/WhatsApp,8.0,valida
+E0040,7A-12130,1,34,RM,3,5,2,7,3,5,6,6,mensual,TikTok,10.0,valida
+E0041,7A-12327,1,47,RM,3,3,1,5,1,2,4,6,1-2 veces al año,Radio/TV,10.0,valida
+E0042,7A-10639,1,29,Valparaíso,4,4,6,1,7,6,3,4,1-2 veces al año,Radio/TV,10.0,valida
+E0043,7A-10654,1,22,Valparaíso,5,3,3,4,4,7,2,1,mensual,Instagram,9.0,valida
+E0044,7A-10676,1,20,Valparaíso,7,4,3,2,5,7,2,3,mensual,TikTok,10.0,valida
+E0045,7A-11494,1,24,RM,2,7,2,7,4,2,4,6,mensual,Vía pública,10.0,valida
+E0046,7A-12029,1,34,RM,3,4,6,2,7,3,5,3,semanal o más,Radio/TV,8.0,valida
+E0047,7A-10245,1,27,RM,7,3,4,2,5,7,3,3,mensual,Instagram,5.0,valida
+E0048,7A-11259,1,32,Valparaíso,5,4,7,1,7,4,3,5,semanal o más,Instagram,10.0,valida
+E0049,7A-11505,1,31,Valparaíso,3,5,7,1,7,4,4,3,mensual,Recomendación,9.0,valida
+E0050,7A-10759,1,31,RM,2,7,4,6,4,4,6,5,mensual,TikTok,9.0,valida
+E0051,7A-10797,1,36,RM,3,6,2,7,4,4,6,7,trimestral,Vía pública,10.0,valida
+E0052,7A-11156,1,20,RM,2,6,4,7,4,4,5,5,mensual,Google,10.0,valida
+E0053,7A-11300,1,29,Valparaíso,3,6,7,2,7,3,4,4,semanal o más,Recomendación,9.0,valida
+E0054,7A-11723,1,21,Valparaíso,7,3,4,4,4,7,4,3,trimestral,Vía pública,7.0,valida
+E0055,7A-12400,1,47,RM,4,5,1,4,1,3,2,5,1-2 veces al año,Vía pública,10.0,valida
+E0056,7A-12033,1,32,RM,4,6,2,7,1,3,6,3,mensual,Vía pública,8.0,valida
+E0057,7A-12354,1,25,RM,3,5,7,2,7,3,5,3,semanal o más,Google,10.0,valida
+E0058,7A-11417,1,19,RM,6,5,3,4,3,7,2,1,mensual,Instagram,9.0,valida
+E0059,7A-11705,1,40,RM,3,5,7,2,6,3,3,3,semanal o más,Email/WhatsApp,8.0,valida
+E0060,7A-11187,1,37,RM,3,6,7,1,6,4,3,4,semanal o más,Vía pública,10.0,valida
+E0061,7A-10766,1,27,Valparaíso,2,5,6,2,7,6,3,5,semanal o más,Recomendación,10.0,valida
+E0062,7A-11402,1,23,RM,7,3,4,3,4,6,5,3,mensual,Google,7.0,valida
+E0063,7A-11840,1,30,RM,6,3,4,3,4,7,4,3,mensual,Radio/TV,8.0,valida
+E0064,7A-12350,1,41,RM,4,6,7,3,6,5,4,5,semanal o más,Recomendación,7.0,valida
+E0065,7A-12504,1,34,RM,4,4,2,5,1,2,4,5,trimestral,Vía pública,10.0,valida
+E0066,7A-10925,1,33,Valparaíso,3,5,3,5,2,2,2,6,trimestral,Recomendación,10.0,valida
+E0067,7A-12160,1,40,RM,6,5,6,4,7,4,3,5,mensual,Recomendación,10.0,valida
+E0068,7A-10582,1,44,Valparaíso,3,4,7,2,7,5,1,3,semanal o más,TikTok,6.0,valida
+E0069,7A-10217,1,33,RM,5,6,6,1,6,4,4,5,semanal o más,Google,8.0,valida
+E0070,7A-11630,1,41,RM,1,4,3,6,2,3,3,7,trimestral,Email/WhatsApp,7.0,valida
+E0071,7A-12028,1,32,RM,4,4,6,2,7,6,3,4,semanal o más,Google,10.0,valida
+E0072,7A-10881,1,35,RM,5,5,2,6,1,3,4,2,trimestral,Email/WhatsApp,5.0,valida
+E0073,7A-12088,1,20,RM,3,6,4,6,5,4,6,7,trimestral,Google,9.0,valida
+E0074,7A-10507,1,19,RM,2,6,6,1,6,4,3,6,semanal o más,Email/WhatsApp,5.0,valida
+E0075,7A-10805,1,24,RM,4,4,3,6,1,3,5,5,trimestral,Radio/TV,9.0,valida
+E0076,7A-10164,1,27,Valparaíso,4,5,7,1,6,4,6,5,trimestral,TikTok,8.0,valida
+E0077,7A-11000,1,31,RM,5,5,5,6,3,4,5,6,1-2 veces al año,Instagram,9.0,valida
+E0078,7A-11693,1,33,Valparaíso,6,3,4,5,4,6,3,3,mensual,TikTok,10.0,valida
+E0079,7A-12045,1,18,Valparaíso,7,2,4,2,5,7,2,2,mensual,Radio/TV,7.0,valida
+E0080,7A-11164,1,18,Valparaíso,5,4,6,4,5,7,2,3,mensual,Google,5.0,valida
+E0081,7A-10355,1,34,RM,4,5,7,3,6,5,3,4,semanal o más,Vía pública,8.0,valida
+E0082,7A-12468,1,37,Valparaíso,4,6,1,6,4,3,5,5,1-2 veces al año,Recomendación,8.0,valida
+E0083,7A-11457,1,23,RM,7,4,4,4,5,6,3,4,mensual,Email/WhatsApp,9.0,valida
+E0084,7A-11944,1,20,RM,4,6,3,5,3,3,4,6,mensual,Google,9.0,valida
+E0085,7A-12405,1,42,RM,6,5,7,1,7,4,4,3,mensual,TikTok,10.0,valida
+E0086,7A-10833,1,45,RM,3,5,7,2,4,2,4,4,mensual,Instagram,10.0,valida
+E0087,7A-12154,1,26,Valparaíso,7,2,2,3,4,7,3,3,mensual,Vía pública,9.0,valida
+E0088,7A-12429,1,32,Valparaíso,3,4,4,7,4,3,4,3,trimestral,Google,10.0,valida
+E0089,7A-10557,1,36,Valparaíso,4,5,7,2,7,3,3,4,1-2 veces al año,TikTok,6.0,valida
+E0090,7A-12090,1,25,Valparaíso,2,6,2,6,5,4,7,5,mensual,Radio/TV,10.0,valida
+E0091,7A-10666,1,55,RM,4,5,3,7,4,3,4,4,trimestral,Google,9.0,valida
+E0092,7A-11965,1,36,RM,7,3,4,2,5,7,1,4,trimestral,Vía pública,5.0,valida
+E0093,7A-10082,1,38,RM,4,5,2,5,3,5,6,7,semanal o más,Recomendación,6.0,valida
+E0094,7A-11227,1,18,RM,3,4,2,6,3,2,5,5,trimestral,Recomendación,10.0,valida
+E0095,7A-12262,1,29,RM,4,5,7,3,6,3,2,3,trimestral,TikTok,6.0,valida
+E0096,7A-10229,1,38,RM,3,6,2,5,2,3,6,5,mensual,Recomendación,5.0,valida
+E0097,7A-10362,1,28,RM,3,4,2,4,2,2,3,4,trimestral,TikTok,9.0,valida
+E0098,7A-11331,1,26,Valparaíso,3,6,2,5,4,4,5,6,mensual,Radio/TV,10.0,valida
+E0099,7A-11918,1,27,RM,5,7,6,3,7,4,4,5,semanal o más,Email/WhatsApp,9.0,valida
+E0100,7A-10987,1,24,RM,2,4,7,1,5,3,3,5,semanal o más,TikTok,7.0,valida
+E0101,7A-10874,1,33,RM,3,4,1,6,1,3,2,5,trimestral,TikTok,9.0,valida
+E0102,7A-10253,1,52,RM,3,5,1,5,1,4,4,3,trimestral,Email/WhatsApp,9.0,valida
+E0103,7A-10044,1,29,RM,7,2,4,4,5,7,3,2,mensual,TikTok,8.0,valida
+E0104,7A-11583,1,29,RM,5,6,6,3,7,5,2,4,semanal o más,Email/WhatsApp,9.0,valida
+E0105,7A-10858,1,29,RM,7,5,5,2,5,5,2,3,mensual,Google,9.0,valida
+E0106,7A-10617,1,39,RM,6,7,7,2,7,3,4,4,semanal o más,Radio/TV,10.0,valida
+E0107,7A-10242,1,28,RM,4,3,7,3,7,2,3,4,semanal o más,Recomendación,10.0,valida
+E0108,7A-11388,1,38,Valparaíso,3,6,1,6,5,3,5,6,trimestral,Vía pública,9.0,valida
+E0109,7A-12471,1,48,RM,3,5,4,5,1,4,4,6,trimestral,Google,5.0,valida
+E0110,7A-10002,1,42,Valparaíso,3,5,3,6,4,4,4,6,trimestral,TikTok,8.0,valida
+E0111,7A-11667,1,31,Valparaíso,2,6,4,6,4,3,5,5,1-2 veces al año,Recomendación,9.0,valida
+E0112,7A-10414,1,25,Valparaíso,7,4,5,4,6,7,3,3,mensual,Vía pública,7.0,valida
+E0113,7A-10438,1,37,RM,5,4,7,3,7,4,3,3,semanal o más,Google,5.0,valida
+E0114,7A-10790,1,31,Valparaíso,5,6,7,2,7,4,4,4,semanal o más,Radio/TV,9.0,valida
+E0115,7A-11186,1,32,Valparaíso,4,5,2,6,2,3,4,6,trimestral,Radio/TV,8.0,valida
+E0116,7A-11916,1,29,Valparaíso,3,5,3,7,5,3,6,7,mensual,Recomendación,8.0,valida
+E0117,7A-10084,1,47,RM,5,5,2,6,1,3,4,4,trimestral,Radio/TV,10.0,valida
+E0118,7A-10203,1,29,Valparaíso,4,5,1,7,3,3,5,5,trimestral,TikTok,6.0,valida
+E0119,7A-11857,1,23,Valparaíso,6,2,3,2,2,7,3,3,mensual,Email/WhatsApp,10.0,valida
+E0120,7A-11835,1,46,RM,3,4,2,6,1,1,3,6,trimestral,TikTok,10.0,valida
+E0121,7A-12318,1,22,RM,5,4,7,4,7,5,4,1,semanal o más,Instagram,7.0,valida
+E0122,7A-10698,1,18,RM,7,3,5,4,5,7,4,1,1-2 veces al año,TikTok,5.0,valida
+E0123,7A-10857,1,23,RM,4,4,7,2,7,4,5,2,semanal o más,Vía pública,6.0,valida
+E0124,7A-12069,1,52,RM,6,6,2,7,3,2,3,5,trimestral,Email/WhatsApp,10.0,valida
+E0125,7A-10868,1,58,RM,4,6,1,6,1,2,4,6,trimestral,Google,10.0,valida
+E0126,7A-10042,1,48,Valparaíso,5,6,7,1,7,3,4,5,semanal o más,Email/WhatsApp,10.0,valida
+E0127,7A-10816,1,59,Valparaíso,2,4,2,6,2,5,5,6,trimestral,Recomendación,8.0,valida
+E0128,7A-11168,1,20,Valparaíso,5,6,5,2,7,4,3,6,trimestral,Instagram,7.0,valida
+E0129,7A-10466,1,42,RM,7,2,5,4,5,7,3,3,mensual,TikTok,10.0,valida
+E0130,7A-11163,1,41,Valparaíso,5,6,4,5,2,3,4,5,1-2 veces al año,Email/WhatsApp,9.0,valida
+E0131,7A-10890,1,53,RM,2,4,3,6,1,3,4,4,trimestral,Google,7.0,valida
+E0132,7A-12498,1,32,RM,3,6,3,7,3,3,4,3,mensual,Google,7.0,valida
+E0133,7A-12330,1,34,RM,4,4,7,4,6,4,4,4,trimestral,Vía pública,8.0,valida
+E0134,7A-11906,1,31,RM,7,4,3,3,4,7,5,3,mensual,Radio/TV,8.0,valida
+E0135,7A-11534,1,31,RM,6,6,7,3,7,2,4,2,semanal o más,Email/WhatsApp,7.0,valida
+E0136,7A-11957,1,23,RM,5,4,7,2,7,5,3,4,semanal o más,TikTok,7.0,valida
+E0137,7A-11205,1,48,RM,5,3,1,6,3,2,5,5,trimestral,Google,10.0,valida
+E0138,7A-10632,1,49,RM,3,3,7,3,7,3,4,4,1-2 veces al año,Radio/TV,9.0,valida
+E0139,7A-10850,1,35,Valparaíso,4,4,3,5,2,4,4,3,trimestral,Email/WhatsApp,9.0,valida
+E0140,7A-10165,1,31,RM,3,5,3,7,4,2,5,6,mensual,Vía pública,10.0,valida
+E0141,7A-10080,1,55,RM,6,6,3,6,2,2,4,5,trimestral,Instagram,6.0,valida
+E0142,7A-12416,1,30,Valparaíso,3,5,7,1,7,4,4,4,semanal o más,TikTok,10.0,valida
+E0143,7A-10585,1,36,RM,4,5,1,7,2,1,3,6,trimestral,Vía pública,10.0,valida
+E0144,7A-12368,1,20,RM,4,6,5,2,7,4,3,5,semanal o más,Vía pública,10.0,valida
+E0145,7A-11818,1,27,Valparaíso,4,4,7,3,7,4,2,4,semanal o más,Instagram,9.0,valida
+E0146,7A-11472,1,30,RM,7,4,4,3,3,7,2,1,semanal o más,Google,5.0,valida
+E0147,7A-12047,1,51,Valparaíso,4,5,2,5,2,3,1,6,1-2 veces al año,Email/WhatsApp,6.0,valida
+E0148,7A-12236,1,38,RM,3,6,1,5,2,1,3,7,mensual,Google,8.0,valida
+E0149,7A-10602,1,37,RM,6,5,6,1,6,4,3,4,semanal o más,Email/WhatsApp,7.0,valida
+E0150,7A-10393,1,52,RM,4,4,2,5,2,4,4,3,trimestral,Radio/TV,8.0,valida
+E0151,7A-10401,1,33,RM,4,6,6,2,7,3,5,6,semanal o más,Vía pública,8.0,valida
+E0152,7A-10176,1,22,RM,6,5,4,3,3,7,3,2,mensual,Radio/TV,9.0,valida
+E0153,7A-10867,1,27,RM,3,6,2,7,2,3,5,6,trimestral,Google,6.0,valida
+E0154,7A-11193,1,42,RM,4,6,7,1,6,4,4,5,semanal o más,Google,7.0,valida
+E0155,7A-12198,1,48,RM,5,6,1,6,2,5,5,5,trimestral,Recomendación,8.0,valida
+E0156,7A-12263,1,59,Valparaíso,5,4,3,7,3,3,4,5,trimestral,TikTok,6.0,valida
+E0157,7A-11413,1,28,Valparaíso,5,6,1,7,2,3,4,5,trimestral,Radio/TV,8.0,valida
+E0158,7A-10623,1,25,RM,3,5,6,2,6,2,2,2,semanal o más,Instagram,9.0,valida
+E0159,7A-11043,1,28,RM,3,7,4,7,3,2,7,5,mensual,Radio/TV,9.0,valida
+E0160,7A-10527,1,28,RM,5,5,7,4,7,4,3,3,semanal o más,Google,10.0,valida
+E0161,7A-10270,1,23,Valparaíso,4,5,7,2,7,4,4,6,semanal o más,Email/WhatsApp,9.0,valida
+E0162,7A-10933,1,31,RM,3,5,2,7,3,3,5,4,1-2 veces al año,Recomendación,10.0,valida
+E0163,7A-10085,1,39,RM,4,3,5,1,7,5,1,5,semanal o más,Recomendación,10.0,valida
+E0164,7A-12369,1,25,RM,1,6,1,6,4,4,6,5,semanal o más,Instagram,6.0,valida
+E0165,7A-10380,1,34,RM,3,6,5,3,5,5,2,4,1-2 veces al año,Google,9.0,valida
+E0166,7A-11926,1,22,RM,3,7,2,7,4,3,5,6,mensual,Email/WhatsApp,10.0,valida
+E0167,7A-10738,1,18,RM,5,6,7,4,7,5,3,5,semanal o más,Email/WhatsApp,9.0,valida
+E0168,7A-10210,1,25,Valparaíso,7,2,3,2,4,7,2,1,mensual,TikTok,10.0,valida
+E0169,7A-12311,1,34,RM,3,7,6,1,5,5,3,4,semanal o más,TikTok,8.0,valida
+E0170,7A-11207,1,46,Valparaíso,5,6,6,2,7,2,3,4,semanal o más,Google,10.0,valida
+E0171,7A-11529,1,26,RM,3,5,2,7,2,4,3,4,semanal o más,Instagram,6.0,valida
+E0172,7A-12446,1,18,Valparaíso,3,5,2,7,6,2,5,6,mensual,Email/WhatsApp,8.0,valida
+E0173,7A-12456,1,38,RM,2,4,6,1,7,4,2,3,semanal o más,Google,7.0,valida
+E0174,7A-12159,1,30,RM,4,4,7,2,7,4,3,3,semanal o más,Vía pública,10.0,valida
+E0175,7A-12336,1,34,RM,3,4,6,2,7,3,3,5,trimestral,Google,9.0,valida
+E0176,7A-10323,1,32,RM,4,5,2,7,2,6,4,5,trimestral,TikTok,10.0,valida
+E0177,7A-10424,1,36,Valparaíso,4,4,4,5,2,3,3,7,trimestral,Radio/TV,9.0,valida
+E0178,7A-11335,1,29,RM,4,7,7,2,5,3,2,3,semanal o más,TikTok,8.0,valida
+E0179,7A-11842,1,18,RM,3,5,2,7,2,3,4,7,mensual,Vía pública,8.0,valida
+E0180,7A-11434,1,55,RM,3,3,3,6,1,3,4,4,semanal o más,Email/WhatsApp,9.0,valida
+E0181,7A-11352,1,42,RM,4,3,1,7,3,3,3,5,trimestral,Instagram,8.0,valida
+E0182,7A-10522,1,20,Valparaíso,4,7,7,1,7,4,4,4,trimestral,Vía pública,8.0,valida
+E0183,7A-12037,1,42,RM,4,6,1,6,2,5,5,3,trimestral,Recomendación,7.0,valida
+E0184,7A-11517,1,18,RM,4,4,2,7,5,1,5,6,mensual,TikTok,7.0,valida
+E0185,7A-12393,1,30,Valparaíso,6,2,4,5,4,7,2,2,mensual,Instagram,6.0,valida
+E0186,7A-11243,1,30,RM,6,2,5,2,4,6,4,2,1-2 veces al año,Email/WhatsApp,4.0,valida
+E0187,7A-10020,1,43,RM,4,4,7,1,7,5,2,5,semanal o más,Vía pública,7.0,valida
+E0188,7A-11354,1,43,RM,5,4,1,5,1,2,4,4,trimestral,Instagram,10.0,valida
+E0189,7A-11303,1,28,RM,3,7,3,7,5,3,5,6,mensual,Radio/TV,10.0,valida
+E0190,7A-10051,1,30,RM,4,6,6,1,7,5,3,5,semanal o más,TikTok,9.0,valida
+E0191,7A-11200,1,18,RM,7,2,3,2,6,6,4,1,mensual,Google,6.0,valida
+E0192,7A-12083,1,42,RM,3,5,3,7,4,2,5,5,mensual,TikTok,10.0,valida
+E0193,7A-11560,1,20,RM,7,3,4,4,4,7,4,3,mensual,Recomendación,7.0,valida
+E0194,7A-11030,1,30,Valparaíso,4,4,1,6,3,3,4,5,trimestral,Email/WhatsApp,10.0,valida
+E0195,7A-12097,1,32,RM,5,3,7,2,6,5,2,5,semanal o más,TikTok,10.0,valida
+E0196,7A-11841,1,28,Valparaíso,7,3,6,3,5,6,2,1,1-2 veces al año,Vía pública,10.0,valida
+E0197,7A-10340,1,18,Valparaíso,7,1,5,3,3,6,2,2,mensual,TikTok,7.0,valida
+E0198,7A-11297,1,50,RM,3,7,1,6,2,1,4,4,trimestral,Radio/TV,7.0,valida
+E0199,7A-11920,1,31,RM,3,5,5,2,5,4,4,3,mensual,Vía pública,10.0,valida
+E0200,7A-10621,1,25,RM,3,6,4,7,4,3,5,6,mensual,Vía pública,8.0,valida
+E0201,7A-10039,1,18,RM,6,2,2,2,4,5,3,1,1-2 veces al año,Google,8.0,valida
+E0202,7A-11511,1,38,RM,5,2,4,1,5,5,3,1,1-2 veces al año,Recomendación,8.0,valida
+E0203,7A-11814,1,38,RM,5,5,5,2,7,3,3,2,1-2 veces al año,Email/WhatsApp,8.0,valida
+E0204,7A-12356,1,42,Valparaíso,5,3,1,5,2,3,5,4,trimestral,Radio/TV,6.0,valida
+E0205,7A-10025,1,41,RM,2,6,3,7,4,5,5,4,mensual,TikTok,8.0,valida
+E0206,7A-12076,1,29,Valparaíso,6,6,7,1,7,7,3,4,semanal o más,Radio/TV,8.0,valida
+E0207,7A-11022,1,39,RM,4,6,7,2,7,5,3,4,semanal o más,Instagram,8.0,valida
+E0208,7A-11616,1,34,RM,6,5,1,4,2,3,3,4,trimestral,Vía pública,9.0,valida
+E0209,7A-12384,1,32,Valparaíso,1,6,1,7,2,3,5,7,mensual,Email/WhatsApp,10.0,valida
+E0210,7A-11367,1,36,RM,4,6,7,1,6,3,3,5,semanal o más,Instagram,8.0,valida
+E0211,7A-11444,1,18,Valparaíso,7,2,6,4,4,7,5,3,mensual,Radio/TV,10.0,valida
+E0212,7A-10342,1,30,RM,5,6,1,7,1,2,5,5,trimestral,Google,9.0,valida
+E0213,7A-10572,1,33,Valparaíso,7,4,6,3,4,7,4,2,semanal o más,Radio/TV,9.0,valida
+E0214,7A-10363,1,28,RM,6,2,4,2,3,7,4,2,mensual,Recomendación,7.0,valida
+E0215,7A-10280,1,32,RM,6,4,7,3,7,4,1,3,semanal o más,Radio/TV,10.0,valida
+E0216,7A-12012,1,35,Valparaíso,2,4,7,2,7,3,3,5,semanal o más,Recomendación,7.0,valida
+E0217,7A-10773,1,25,RM,3,7,2,7,5,3,5,6,trimestral,Radio/TV,10.0,valida
+E0218,7A-10752,1,43,Valparaíso,7,2,6,3,4,7,2,2,mensual,Email/WhatsApp,6.0,valida
+E0219,7A-10664,1,26,Valparaíso,7,3,4,5,4,7,5,2,mensual,Google,10.0,valida
+E0220,7A-11425,1,40,Valparaíso,3,6,3,7,1,5,5,3,trimestral,TikTok,6.0,valida
+E0221,7A-11291,1,28,RM,7,2,4,3,3,7,2,1,mensual,Email/WhatsApp,8.0,valida
+E0222,7A-12108,1,27,Valparaíso,7,3,4,3,6,6,2,2,mensual,Email/WhatsApp,7.0,valida
+E0223,7A-11964,1,22,Valparaíso,7,1,6,3,5,7,2,2,mensual,Instagram,7.0,valida
+E0224,7A-10518,1,29,RM,4,5,7,1,7,4,4,3,semanal o más,Instagram,7.0,valida
+E0225,7A-12482,1,31,RM,5,4,2,7,3,2,5,5,trimestral,Google,6.0,valida
+E0226,7A-10099,1,38,RM,5,6,7,2,7,3,3,3,semanal o más,Google,6.0,valida
+E0227,7A-10940,1,39,Valparaíso,4,6,7,1,7,5,4,5,semanal o más,Recomendación,8.0,valida
+E0228,7A-11678,1,31,RM,7,3,3,2,4,6,3,1,mensual,Vía pública,9.0,valida
+E0229,7A-10862,1,46,RM,3,6,3,6,3,2,5,4,trimestral,Recomendación,9.0,valida
+E0230,7A-10238,1,24,Valparaíso,6,3,4,2,4,7,3,4,mensual,Vía pública,5.0,valida
+E0231,7A-11551,1,57,RM,5,6,3,7,2,2,4,5,trimestral,Radio/TV,7.0,valida
+E0232,7A-10861,1,21,RM,2,6,4,7,6,5,4,6,mensual,Email/WhatsApp,10.0,valida
+E0233,7A-10132,1,40,RM,4,6,7,4,7,4,3,4,mensual,Recomendación,9.0,valida
+E0234,7A-10411,1,37,RM,4,3,3,6,1,4,3,4,trimestral,Recomendación,10.0,valida
+E0235,7A-10156,1,18,RM,6,1,4,3,5,7,4,1,mensual,Instagram,9.0,valida
+E0236,7A-11361,1,28,Valparaíso,3,2,7,1,7,3,3,5,semanal o más,Google,9.0,valida
+E0237,7A-11228,1,35,RM,4,4,3,6,4,3,5,4,trimestral,Google,7.0,valida
+E0238,7A-11368,1,46,Valparaíso,4,4,1,6,2,3,5,4,mensual,Google,10.0,valida
+E0239,7A-10005,1,42,RM,5,5,2,7,1,4,3,5,trimestral,Vía pública,7.0,valida
+E0240,7A-11955,1,18,RM,7,2,6,3,4,6,3,2,mensual,Radio/TV,9.0,valida
+E0241,7A-10498,1,40,Valparaíso,4,5,1,5,2,3,4,6,trimestral,TikTok,10.0,valida
+E0242,7A-10014,1,45,RM,4,7,1,6,2,3,4,6,trimestral,Vía pública,10.0,valida
+E0243,7A-10691,1,27,RM,4,5,7,2,7,4,4,5,semanal o más,TikTok,9.0,valida
+E0244,7A-10736,1,39,RM,4,4,4,2,5,3,1,4,semanal o más,Email/WhatsApp,10.0,valida
+E0245,7A-11960,1,39,RM,3,5,7,2,7,3,3,4,semanal o más,Radio/TV,9.0,valida
+E0246,7A-10373,1,31,RM,4,5,6,2,6,4,3,2,semanal o más,Google,9.0,valida
+E0247,7A-12343,1,21,RM,4,5,6,2,7,6,3,5,trimestral,Instagram,8.0,valida
+E0248,7A-12223,1,18,RM,5,7,3,6,4,3,4,7,mensual,TikTok,10.0,valida
+E0249,7A-11202,1,18,RM,4,7,6,3,7,5,3,4,trimestral,Vía pública,10.0,valida
+E0250,7A-10225,1,46,RM,4,5,2,5,3,4,4,4,trimestral,Radio/TV,9.0,valida
+E0251,7A-11651,1,22,RM,2,5,7,1,6,5,3,3,semanal o más,TikTok,10.0,valida
+E0252,7A-11379,1,33,RM,4,5,7,1,6,2,3,4,semanal o más,Vía pública,4.0,valida
+E0253,7A-12048,1,41,RM,4,3,2,6,1,2,4,6,1-2 veces al año,Email/WhatsApp,6.0,valida
+E0254,7A-10015,1,31,Valparaíso,4,6,1,6,1,3,3,6,trimestral,Instagram,5.0,valida
+E0255,7A-12443,1,26,Valparaíso,3,5,7,2,7,4,3,6,semanal o más,Email/WhatsApp,9.0,valida
+E0256,7A-11828,1,40,Valparaíso,4,4,2,6,2,2,3,5,trimestral,Recomendación,9.0,valida
+E0257,7A-10408,1,18,Valparaíso,7,5,6,4,5,7,4,3,mensual,Google,7.0,valida
+E0258,7A-10297,1,35,RM,4,3,7,1,7,3,3,3,trimestral,Vía pública,10.0,valida
+E0259,7A-11582,1,21,RM,4,6,3,7,4,4,6,5,mensual,Vía pública,9.0,valida
+E0260,7A-10121,1,40,RM,3,7,3,6,5,1,4,6,mensual,Recomendación,6.0,valida
+E0261,7A-12101,1,26,Valparaíso,3,5,7,2,7,4,5,7,semanal o más,Radio/TV,8.0,valida
+E0262,7A-11561,1,37,RM,5,5,1,6,1,5,4,4,trimestral,Radio/TV,6.0,valida
+E0263,7A-10089,1,31,Valparaíso,2,5,7,1,7,6,3,5,semanal o más,Recomendación,10.0,valida
+E0264,7A-12266,1,24,RM,7,2,4,2,4,6,2,2,mensual,TikTok,5.0,valida
+E0265,7A-10145,1,31,Valparaíso,2,5,7,1,7,5,4,7,semanal o más,Instagram,9.0,valida
+E0266,7A-11478,1,19,Valparaíso,4,7,4,7,4,2,4,7,mensual,Vía pública,6.0,valida
+E0267,7A-11254,1,24,RM,3,4,7,3,7,3,2,4,semanal o más,Recomendación,8.0,valida
+E0268,7A-12059,1,47,RM,3,6,2,7,1,2,3,5,trimestral,Recomendación,6.0,valida
+E0269,7A-10259,1,53,RM,3,5,3,6,3,3,6,5,1-2 veces al año,Recomendación,5.0,valida
+E0270,7A-11852,1,18,RM,5,2,3,3,5,7,4,2,mensual,Google,6.0,valida
+E0271,7A-11663,1,24,RM,7,2,4,2,4,6,4,2,mensual,Vía pública,10.0,valida
+E0272,7A-12027,1,30,Valparaíso,6,4,3,2,3,7,4,2,mensual,Email/WhatsApp,10.0,valida
+E0273,7A-10725,1,28,RM,4,5,6,3,7,5,2,5,trimestral,TikTok,10.0,valida
+E0274,7A-11783,1,18,RM,6,2,1,4,3,7,2,2,trimestral,Vía pública,10.0,valida
+E0275,7A-11034,1,18,RM,7,2,2,4,5,7,2,4,mensual,Vía pública,8.0,valida
+E0276,7A-12474,1,38,RM,3,6,2,7,4,4,5,7,mensual,Email/WhatsApp,8.0,valida
+E0277,7A-11323,1,31,RM,7,4,4,4,4,7,4,3,mensual,Instagram,8.0,valida
+E0278,7A-11570,1,31,RM,5,6,1,5,1,2,3,6,trimestral,Google,6.0,valida
+E0279,7A-10155,1,43,RM,3,5,7,2,7,5,4,4,mensual,Radio/TV,9.0,valida
+E0280,7A-12075,1,41,RM,4,7,1,6,2,3,3,3,trimestral,Radio/TV,8.0,valida
+E0281,7A-11765,1,23,RM,4,6,2,7,2,6,5,5,1-2 veces al año,Instagram,5.0,valida
+E0282,7A-10579,1,29,RM,6,4,3,4,2,2,3,4,trimestral,Radio/TV,9.0,valida
+E0283,7A-12241,1,28,RM,2,6,5,7,3,4,6,4,mensual,Recomendación,8.0,valida
+E0284,7A-11294,1,34,RM,4,5,7,2,7,4,4,4,trimestral,Instagram,10.0,valida
+E0285,7A-11647,1,32,RM,4,5,6,2,7,5,4,2,semanal o más,TikTok,10.0,valida
+E0286,7A-11922,1,19,RM,2,7,4,6,2,3,5,7,mensual,Radio/TV,9.0,valida
+E0287,7A-10285,1,23,RM,7,3,5,5,4,7,4,1,mensual,Instagram,9.0,valida
+E0288,7A-10169,1,18,RM,5,5,5,2,5,7,3,2,mensual,TikTok,9.0,valida
+E0289,7A-10382,1,22,RM,6,2,3,5,5,7,2,2,mensual,Recomendación,10.0,valida
+E0290,7A-11519,1,19,Valparaíso,3,6,4,5,5,2,5,6,mensual,TikTok,9.0,valida
+E0291,7A-11781,1,37,RM,4,5,5,2,7,4,3,5,semanal o más,Email/WhatsApp,5.0,valida
+E0292,7A-11515,1,43,RM,5,6,7,1,7,5,4,5,mensual,Email/WhatsApp,7.0,valida
+E0293,7A-11794,1,36,RM,4,5,2,7,1,2,3,4,trimestral,Email/WhatsApp,7.0,valida
+E0294,7A-11716,1,40,RM,3,6,2,6,2,4,4,6,1-2 veces al año,Email/WhatsApp,9.0,valida
+E0295,7A-10528,1,27,RM,5,4,6,1,6,5,1,4,semanal o más,Instagram,6.0,valida
+E0296,7A-11764,1,34,Valparaíso,1,6,4,7,4,2,5,6,mensual,Recomendación,9.0,valida
+E0297,7A-11811,1,46,Valparaíso,4,6,7,2,7,3,1,3,semanal o más,TikTok,10.0,valida
+E0298,7A-12251,1,40,RM,5,6,7,3,5,3,4,5,semanal o más,Email/WhatsApp,8.0,valida
+E0299,7A-11275,1,28,RM,3,6,4,6,3,4,5,6,mensual,Email/WhatsApp,9.0,valida
+E0300,7A-11680,1,40,RM,4,5,7,1,7,4,3,5,semanal o más,TikTok,10.0,valida
+E0301,7A-10447,1,33,RM,1,6,3,6,5,3,3,7,trimestral,Google,9.0,valida
+E0302,7A-11112,1,36,Valparaíso,3,5,5,6,4,3,4,5,mensual,Instagram,7.0,valida
+E0303,7A-12486,1,30,RM,7,2,2,2,5,5,1,1,mensual,Instagram,4.0,valida
+E0304,7A-12221,1,52,RM,5,4,4,5,2,3,4,4,trimestral,Radio/TV,8.0,valida
+E0305,7A-10588,1,36,RM,5,6,3,6,2,4,3,5,trimestral,Vía pública,9.0,valida
+E0306,7A-11577,1,45,Valparaíso,4,5,2,7,2,3,5,4,trimestral,Radio/TV,8.0,valida
+E0307,7A-10482,1,33,RM,7,5,3,4,4,7,2,2,mensual,Google,5.0,valida
+E0308,7A-11656,1,38,Valparaíso,4,5,3,7,2,3,3,5,trimestral,Vía pública,4.0,valida
+E0309,7A-11161,1,18,RM,5,4,7,3,7,4,3,5,semanal o más,Vía pública,6.0,valida
+E0310,7A-12322,1,23,RM,5,3,4,2,4,7,3,2,mensual,TikTok,9.0,valida
+E0311,7A-11913,1,30,RM,5,5,7,1,7,4,3,2,trimestral,Instagram,10.0,valida
+E0312,7A-12132,1,30,RM,3,7,4,6,4,2,4,7,mensual,Instagram,10.0,valida
+E0313,7A-12196,1,38,RM,3,4,2,7,3,4,5,5,trimestral,Instagram,8.0,valida
+E0314,7A-10584,1,33,RM,3,3,7,2,6,5,4,6,semanal o más,Recomendación,6.0,valida
+E0315,7A-10663,1,24,RM,7,2,5,3,3,7,3,2,mensual,Radio/TV,10.0,valida
+E0316,7A-10941,1,39,RM,4,4,1,6,2,2,3,5,trimestral,Vía pública,9.0,valida
+E0317,7A-10188,1,26,RM,5,5,7,3,7,3,3,4,semanal o más,Vía pública,10.0,valida
+E0318,7A-11778,1,46,RM,2,5,2,7,2,3,4,3,trimestral,Radio/TV,8.0,valida
+E0319,7A-12244,1,42,RM,5,5,7,2,7,5,5,4,mensual,TikTok,10.0,valida
+E0320,7A-10931,1,18,RM,3,5,5,4,7,2,1,3,trimestral,Recomendación,7.0,valida
+E0321,7A-10484,1,23,RM,2,7,3,7,5,3,4,7,mensual,Radio/TV,4.0,valida
+E0322,7A-11688,1,30,RM,4,5,3,7,3,3,4,6,trimestral,Recomendación,10.0,valida
+E0323,7A-10308,1,18,Valparaíso,7,3,3,3,4,6,3,1,mensual,Recomendación,10.0,valida
+E0324,7A-10026,1,29,RM,7,2,3,1,6,7,2,3,mensual,Recomendación,3.0,valida
+E0325,7A-12275,1,28,Valparaíso,5,6,7,2,7,4,2,5,semanal o más,Recomendación,9.0,valida
+E0326,7A-11486,1,31,Valparaíso,4,6,1,7,2,2,4,5,mensual,Google,8.0,valida
+E0327,7A-12264,1,31,RM,5,5,5,4,7,5,4,4,semanal o más,Google,6.0,valida
+E0328,7A-10800,1,27,Valparaíso,2,7,3,7,4,5,4,6,mensual,Email/WhatsApp,10.0,valida
+E0329,7A-10151,1,33,RM,3,5,6,3,7,4,3,6,semanal o más,Instagram,10.0,valida
+E0330,7A-11557,1,49,Valparaíso,4,6,3,4,3,4,4,5,trimestral,Radio/TV,8.0,valida
+E0331,7A-12053,1,35,Valparaíso,6,5,3,5,2,1,5,5,trimestral,Radio/TV,7.0,valida
+E0332,7A-12222,1,49,Valparaíso,4,7,3,7,5,2,5,5,mensual,Email/WhatsApp,6.0,valida
+E0333,7A-11591,1,37,RM,4,4,2,6,3,3,5,6,trimestral,Google,7.0,valida
+E0334,7A-11285,1,32,Valparaíso,4,4,6,1,7,3,2,3,semanal o más,Email/WhatsApp,10.0,valida
+E0335,7A-11137,1,41,Valparaíso,3,5,7,4,7,4,2,3,semanal o más,Vía pública,5.0,valida
+E0336,7A-10288,1,30,Valparaíso,7,3,6,3,3,6,2,2,mensual,Google,7.0,valida
+E0337,7A-11139,1,44,RM,4,4,3,5,2,6,5,6,mensual,Google,6.0,valida
+E0338,7A-10205,1,23,RM,7,2,5,4,4,7,3,1,mensual,Radio/TV,8.0,valida
+E0339,7A-10083,1,26,RM,6,4,6,2,7,4,2,3,semanal o más,Instagram,8.0,valida
+E0340,7A-11707,1,35,RM,3,3,6,3,7,3,4,3,semanal o más,Vía pública,7.0,valida
+E0341,7A-11225,1,42,RM,5,6,2,7,3,2,5,5,trimestral,Email/WhatsApp,6.0,valida
+E0342,7A-10795,1,20,RM,2,5,6,7,4,1,7,6,mensual,Email/WhatsApp,10.0,valida
+E0343,7A-12348,1,42,RM,4,3,3,7,1,2,4,6,trimestral,Email/WhatsApp,8.0,valida
+E0344,7A-12395,1,22,RM,7,4,6,4,5,6,3,3,semanal o más,TikTok,10.0,valida
+E0345,7A-11873,1,18,RM,1,6,4,5,4,5,5,4,mensual,Google,8.0,valida
+E0346,7A-11005,1,31,Valparaíso,5,3,5,3,3,5,2,3,mensual,Vía pública,8.0,valida
+E0347,7A-11719,1,32,RM,6,5,1,5,1,2,6,7,trimestral,Vía pública,8.0,valida
+E0348,7A-10949,1,25,RM,5,5,2,6,2,4,2,5,1-2 veces al año,Google,8.0,valida
+E0349,7A-10116,1,38,RM,4,5,7,3,7,5,4,4,semanal o más,Instagram,8.0,valida
+E0350,7A-12180,1,54,Valparaíso,4,3,2,7,3,4,2,6,trimestral,Instagram,7.0,valida
+E0351,7A-12391,1,35,RM,5,5,7,2,7,4,3,4,semanal o más,TikTok,10.0,valida
+E0352,7A-11132,1,19,Valparaíso,4,6,6,2,7,4,2,3,mensual,Instagram,9.0,valida
+E0353,7A-11079,1,29,Valparaíso,7,2,5,3,5,6,4,1,mensual,Recomendación,7.0,valida
+E0354,7A-12148,1,25,RM,1,7,4,6,5,4,5,6,semanal o más,TikTok,9.0,valida
+E0355,7A-10643,1,19,RM,6,3,3,4,5,7,5,1,trimestral,Radio/TV,8.0,valida
+E0356,7A-12202,1,26,RM,5,5,2,7,4,2,6,6,mensual,Radio/TV,8.0,valida
+E0357,7A-10219,1,28,Valparaíso,2,6,3,7,5,2,5,6,mensual,Radio/TV,9.0,valida
+E0358,7A-12234,1,22,RM,4,5,2,6,3,4,4,7,trimestral,Recomendación,5.0,valida
+E0359,7A-12519,1,32,RM,7,3,5,2,5,6,2,1,mensual,Email/WhatsApp,7.0,valida
+E0360,7A-12061,1,24,RM,4,7,4,7,2,4,7,7,mensual,Email/WhatsApp,10.0,valida
+E0361,7A-11574,1,28,RM,3,6,5,3,7,6,1,5,semanal o más,Email/WhatsApp,9.0,valida
+E0362,7A-11717,1,49,RM,3,6,7,1,7,4,4,2,trimestral,Vía pública,9.0,valida
+E0363,7A-11100,1,35,RM,5,6,7,1,6,3,4,3,mensual,Recomendación,9.0,valida
+E0364,7A-12203,1,32,RM,7,1,5,3,3,6,3,1,mensual,Email/WhatsApp,9.0,valida
+E0365,7A-10331,1,26,Valparaíso,2,7,4,7,4,2,7,5,mensual,Radio/TV,6.0,valida
+E0366,7A-11357,1,50,RM,3,5,4,7,3,3,5,5,mensual,Instagram,7.0,valida
+E0367,7A-11176,1,39,RM,4,4,7,2,7,5,5,4,semanal o más,Recomendación,10.0,valida
+E0368,7A-11972,1,18,RM,6,4,2,2,4,7,3,1,mensual,TikTok,7.0,valida
+E0369,7A-12162,1,46,RM,6,6,6,1,6,2,5,4,semanal o más,Radio/TV,7.0,valida
+E0370,7A-11067,1,39,RM,4,6,2,6,1,1,4,5,trimestral,Vía pública,8.0,valida
+E0371,7A-10031,1,49,RM,6,5,7,3,5,3,4,3,semanal o más,Recomendación,7.0,valida
+E0372,7A-11694,1,18,Valparaíso,3,6,2,7,2,4,4,7,mensual,Email/WhatsApp,8.0,valida
+E0373,7A-11266,1,41,RM,4,4,4,6,1,4,4,4,trimestral,Instagram,8.0,valida
+E0374,7A-10463,1,35,Valparaíso,4,5,6,3,7,4,2,6,semanal o más,Recomendación,7.0,valida
+E0375,7A-11231,1,33,Valparaíso,1,7,4,7,3,4,4,6,mensual,Vía pública,8.0,valida
+E0376,7A-10732,1,43,Valparaíso,4,5,3,7,2,5,3,7,trimestral,TikTok,9.0,valida
+E0377,7A-10952,1,27,RM,4,4,1,6,2,3,5,4,trimestral,Google,10.0,valida
+E0378,7A-10494,1,21,RM,6,2,5,3,3,7,4,2,mensual,Email/WhatsApp,7.0,valida
+E0379,7A-11993,1,28,RM,4,7,1,7,3,3,2,5,semanal o más,TikTok,6.0,valida
+E0380,7A-11724,1,35,Valparaíso,5,4,1,4,2,2,7,7,trimestral,Recomendación,9.0,valida
+E0381,7A-11089,1,30,RM,4,4,7,3,6,4,3,6,semanal o más,Recomendación,7.0,valida
+E0382,7A-12280,1,27,Valparaíso,6,2,4,2,5,7,2,1,trimestral,Vía pública,9.0,valida
+E0383,7A-11013,1,22,RM,4,5,3,7,4,2,4,7,mensual,Instagram,10.0,valida
+E0384,7A-10100,1,47,Valparaíso,3,4,1,5,2,1,4,7,1-2 veces al año,TikTok,9.0,valida
+E0385,7A-10889,1,23,RM,7,2,4,3,5,6,4,1,trimestral,Google,6.0,valida
+E0386,7A-11372,1,21,RM,7,3,4,1,2,7,5,2,mensual,Google,10.0,valida
+E0387,7A-10336,1,25,RM,7,3,4,5,3,6,4,1,mensual,Google,5.0,valida
+E0388,7A-12068,1,51,Valparaíso,4,5,1,6,2,3,4,4,trimestral,Recomendación,8.0,valida
+E0389,7A-12152,1,36,RM,7,4,4,3,5,6,1,2,semanal o más,Radio/TV,8.0,valida
+E0390,7A-12470,1,41,RM,5,5,7,2,7,4,3,3,semanal o más,Radio/TV,10.0,valida
+E0391,7A-11827,1,33,RM,2,7,3,7,4,4,4,5,mensual,Email/WhatsApp,10.0,valida
+E0392,7A-10760,1,35,RM,7,3,3,3,5,7,2,1,trimestral,Vía pública,8.0,valida
+E0393,7A-12437,1,30,RM,4,4,6,2,7,4,2,3,semanal o más,Instagram,9.0,valida
+E0394,7A-10441,1,18,RM,7,2,3,2,4,7,3,1,trimestral,Vía pública,9.0,valida
+E0395,7A-10465,1,33,RM,7,4,4,4,3,6,3,1,mensual,Instagram,8.0,valida
+E0396,7A-10954,1,28,RM,7,4,4,4,5,7,4,1,mensual,Vía pública,10.0,valida
+E0397,7A-11586,1,32,RM,5,2,1,6,2,4,2,4,trimestral,Radio/TV,7.0,valida
+E0398,7A-12375,1,35,Valparaíso,5,4,2,6,3,1,4,7,1-2 veces al año,TikTok,9.0,valida
+E0399,7A-11407,1,19,Valparaíso,7,4,4,4,3,7,4,2,1-2 veces al año,Google,9.0,valida
+E0400,7A-12475,1,38,RM,3,5,7,3,6,5,1,5,semanal o más,Vía pública,9.0,valida
+E0401,7A-12213,1,32,RM,6,6,7,3,5,4,3,4,1-2 veces al año,Recomendación,9.0,valida
+E0402,7A-10147,1,38,RM,3,5,5,2,7,3,2,4,1-2 veces al año,TikTok,10.0,valida
+E0403,7A-11085,1,28,RM,3,5,1,7,3,2,3,5,trimestral,Recomendación,9.0,valida
+E0404,7A-11238,1,34,RM,7,3,4,1,5,7,1,1,semanal o más,TikTok,5.0,valida
+E0405,7A-11015,1,29,RM,5,6,7,3,7,4,3,4,semanal o más,Email/WhatsApp,10.0,valida
+E0406,7A-11741,1,21,RM,3,5,4,5,3,3,5,7,mensual,Google,7.0,valida
+E0407,7A-12249,1,18,Valparaíso,7,3,5,2,4,6,2,2,mensual,Radio/TV,7.0,valida
+E0408,7A-10997,1,54,Valparaíso,3,4,3,6,4,3,3,5,trimestral,Email/WhatsApp,10.0,valida
+E0409,7A-10610,1,34,RM,3,4,2,7,3,3,4,6,trimestral,Recomendación,8.0,valida
+E0410,7A-12112,1,22,Valparaíso,7,4,3,4,3,7,2,3,mensual,Instagram,3.0,valida
+E0411,7A-11204,1,43,RM,2,6,2,7,4,3,7,7,mensual,Google,7.0,valida
+E0412,7A-10785,1,20,Valparaíso,7,4,3,2,4,7,2,3,mensual,Google,8.0,valida
+E0413,7A-10040,1,30,RM,6,3,4,3,2,7,3,1,trimestral,TikTok,7.0,valida
+E0414,7A-10443,1,56,RM,3,3,1,7,2,4,5,5,mensual,Recomendación,7.0,valida
+E0415,7A-10575,1,20,RM,4,7,2,7,5,3,5,5,mensual,Recomendación,8.0,valida
+E0416,7A-10281,1,36,RM,3,6,5,6,4,4,4,5,1-2 veces al año,Google,7.0,valida
+E0417,7A-10123,1,30,RM,1,5,1,5,3,3,6,5,trimestral,Email/WhatsApp,10.0,valida
+E0418,7A-11696,1,18,RM,3,5,3,6,2,1,5,6,mensual,Instagram,10.0,valida
+E0419,7A-10908,1,33,RM,2,7,2,7,5,3,5,5,mensual,Radio/TV,9.0,valida
+E0420,7A-12161,1,20,RM,5,3,5,3,2,7,5,4,semanal o más,Email/WhatsApp,8.0,valida
+E0421,7A-10806,1,45,Valparaíso,3,5,3,7,1,3,3,6,trimestral,Email/WhatsApp,8.0,valida
+E0422,7A-11319,1,32,RM,3,4,7,3,7,3,2,5,mensual,Vía pública,7.0,valida
+E0423,7A-10440,1,35,RM,6,6,6,1,6,4,2,4,semanal o más,Email/WhatsApp,8.0,valida
+E0424,7A-11270,1,25,RM,4,3,5,3,5,7,1,1,mensual,Vía pública,10.0,valida
+E0425,7A-11802,1,29,RM,4,6,7,1,7,4,3,3,semanal o más,Instagram,10.0,valida
+E0426,7A-12432,1,22,RM,3,4,7,2,5,3,3,5,semanal o más,Email/WhatsApp,10.0,valida
+E0427,7A-11628,1,36,Valparaíso,4,5,7,3,7,4,5,5,semanal o más,Google,10.0,valida
+E0428,7A-11264,1,31,RM,3,5,7,2,7,4,2,4,semanal o más,Instagram,9.0,valida
+E0429,7A-10231,1,28,RM,4,6,7,1,5,3,4,3,semanal o más,Google,10.0,valida
+E0430,7A-12025,1,24,RM,7,4,4,2,3,7,4,3,mensual,Recomendación,9.0,valida
+E0431,7A-10916,1,28,RM,3,4,6,3,6,5,3,2,semanal o más,Instagram,6.0,valida
+E0432,7A-11646,1,35,Valparaíso,2,6,3,7,5,4,7,7,mensual,Radio/TV,10.0,valida
+E0433,7A-10946,1,23,RM,7,4,4,2,5,6,3,2,mensual,Instagram,5.0,valida
+E0434,7A-11575,1,44,RM,4,4,7,1,7,4,4,1,1-2 veces al año,Vía pública,10.0,valida
+E0435,7A-11020,1,26,RM,7,4,6,3,5,7,4,3,mensual,Instagram,10.0,valida
+E0436,7A-11542,1,40,RM,4,5,2,6,2,2,3,6,trimestral,Recomendación,8.0,valida
+E0437,7A-10385,1,19,Valparaíso,6,3,5,4,2,6,3,2,mensual,Vía pública,10.0,valida
+E0438,7A-11762,1,36,Valparaíso,3,7,1,5,2,3,5,5,trimestral,Instagram,7.0,valida
+E0439,7A-12287,1,28,Valparaíso,3,6,2,7,5,3,5,7,mensual,TikTok,9.0,valida
+E0440,7A-11881,1,36,Valparaíso,2,6,2,7,3,3,7,7,mensual,Recomendación,6.0,valida
+E0441,7A-10671,1,27,RM,3,7,7,2,7,4,2,5,semanal o más,Google,6.0,valida
+E0442,7A-10604,1,31,Valparaíso,3,4,7,2,7,5,3,3,semanal o más,Instagram,8.0,valida
+E0443,7A-11580,1,35,RM,6,4,7,1,6,3,3,2,semanal o más,Instagram,8.0,valida
+E0444,7A-10299,1,18,RM,6,3,6,3,5,7,2,2,1-2 veces al año,TikTok,7.0,valida
+E0445,7A-10444,1,35,RM,2,6,3,7,4,2,5,7,mensual,Email/WhatsApp,10.0,valida
+E0446,7A-10853,1,18,RM,5,3,5,3,2,6,2,1,mensual,Recomendación,9.0,valida
+E0447,7A-10197,1,24,RM,6,2,3,2,2,7,1,1,mensual,TikTok,8.0,valida
+E0448,7A-11655,1,34,RM,4,5,4,6,2,4,3,6,trimestral,TikTok,8.0,valida
+E0449,7A-10838,1,29,RM,4,6,3,7,6,3,4,6,mensual,Email/WhatsApp,8.0,valida
+E0450,,0,34,RM,5,5,6,2,7,4,5,4,semanal o más,TikTok,,valida
+E0451,,0,30,RM,4,4,2,6,2,4,3,4,mensual,Radio/TV,,valida
+E0452,,0,44,RM,4,5,7,3,6,6,4,5,semanal o más,Instagram,,valida
+E0453,,0,18,Valparaíso,7,5,4,2,3,7,2,1,semanal o más,Vía pública,,valida
+E0454,,0,39,RM,3,6,4,6,2,4,2,5,trimestral,Radio/TV,,valida
+E0455,,0,31,Valparaíso,4,7,4,7,4,3,6,5,trimestral,Vía pública,,valida
+E0456,,0,24,Valparaíso,5,5,4,7,3,2,5,5,semanal o más,Instagram,,valida
+E0457,,0,36,RM,6,3,5,2,4,6,4,1,trimestral,Recomendación,,valida
+E0458,,0,37,RM,4,5,3,6,2,4,4,6,trimestral,Email/WhatsApp,,valida
+E0459,,0,18,RM,7,4,5,4,4,7,3,2,trimestral,Google,,valida
+E0460,,0,25,RM,5,5,7,1,7,4,3,3,semanal o más,Vía pública,,valida
+E0461,,0,47,Valparaíso,4,7,2,6,3,3,3,4,trimestral,TikTok,,valida
+E0462,,0,24,Valparaíso,4,7,3,7,4,3,3,5,mensual,Instagram,,valida
+E0463,,0,26,RM,6,4,4,4,5,6,2,2,mensual,Recomendación,,valida
+E0464,,0,32,RM,6,6,5,2,6,4,4,3,trimestral,Google,,valida
+E0465,,0,42,RM,5,4,5,1,7,4,1,2,semanal o más,Google,,valida
+E0466,,0,26,RM,3,5,6,1,6,5,2,4,semanal o más,Vía pública,,valida
+E0467,,0,19,RM,3,5,6,1,7,3,2,6,semanal o más,TikTok,,valida
+E0468,,0,33,RM,2,6,2,7,3,4,5,6,mensual,Recomendación,,valida
+E0469,,0,38,RM,4,5,7,1,6,4,3,3,semanal o más,Radio/TV,,valida
+E0470,,0,29,Valparaíso,5,4,6,1,7,4,5,3,semanal o más,Radio/TV,,valida
+E0471,,0,25,RM,7,3,5,4,4,7,2,3,mensual,TikTok,,valida
+E0472,,0,50,RM,5,5,3,7,1,2,5,5,trimestral,Google,,valida
+E0473,,0,26,Valparaíso,3,6,2,7,6,2,4,6,semanal o más,Instagram,,valida
+E0474,,0,26,RM,4,6,2,7,4,3,3,6,mensual,Email/WhatsApp,,valida
+E0475,,0,31,RM,4,4,2,6,1,2,4,6,mensual,Vía pública,,valida
+E0476,,0,46,Valparaíso,4,4,2,6,1,5,5,4,semanal o más,Radio/TV,,valida
+E0477,,0,41,RM,4,5,7,4,6,3,4,4,semanal o más,Vía pública,,valida
+E0478,,0,18,RM,5,4,6,3,4,7,2,2,mensual,Recomendación,,valida
+E0479,,0,18,RM,6,5,5,5,4,7,2,4,mensual,Radio/TV,,valida
+E0480,,0,38,RM,5,4,7,2,7,4,3,3,semanal o más,Radio/TV,,valida
+E0481,,0,43,RM,7,2,5,2,3,7,4,2,semanal o más,Recomendación,,valida
+E0482,,0,44,RM,5,4,7,2,6,6,2,3,semanal o más,Recomendación,,valida
+E0483,,0,41,RM,3,7,4,7,4,3,6,6,semanal o más,Instagram,,valida
+E0484,,0,37,RM,5,4,1,5,2,3,4,4,semanal o más,TikTok,,valida
+E0485,,0,38,Valparaíso,6,3,7,3,5,4,3,3,semanal o más,Google,,valida
+E0486,,0,28,RM,4,5,7,1,7,3,5,3,semanal o más,Google,,valida
+E0487,,0,32,RM,2,5,7,1,6,4,3,4,semanal o más,TikTok,,valida
+E0488,,0,38,RM,3,7,5,6,3,4,5,7,mensual,Recomendación,,valida
+E0489,,0,55,RM,5,3,1,5,2,4,5,6,trimestral,Vía pública,,valida
+E0490,,0,28,Valparaíso,3,7,4,7,4,4,5,7,mensual,Vía pública,,valida
+E0491,,0,36,RM,3,5,7,1,7,4,3,2,semanal o más,Instagram,,valida
+E0492,,0,31,Valparaíso,2,4,1,7,1,2,3,5,trimestral,Instagram,,valida
+E0493,,0,43,RM,4,6,1,5,3,4,5,4,mensual,TikTok,,valida
+E0494,,0,22,Valparaíso,2,6,3,7,2,5,6,6,mensual,Email/WhatsApp,,valida
+E0495,,0,20,RM,4,6,6,3,6,6,4,4,semanal o más,TikTok,,valida
+E0496,,0,38,Valparaíso,4,7,5,7,6,3,5,7,mensual,TikTok,,valida
+E0497,,0,41,RM,4,6,7,2,7,4,3,3,mensual,Email/WhatsApp,,valida
+E0498,,0,43,RM,4,5,1,7,2,3,4,7,trimestral,Radio/TV,,valida
+E0499,,0,22,RM,2,7,4,4,4,2,6,6,mensual,Email/WhatsApp,,valida
+E0500,,0,27,RM,7,1,5,2,5,7,2,3,semanal o más,Email/WhatsApp,,valida
+E0501,,0,21,Valparaíso,7,3,5,4,4,6,3,1,mensual,Instagram,,valida
+E0502,,0,18,RM,6,2,4,4,4,6,2,3,mensual,TikTok,,valida
+E0503,,0,33,RM,5,6,2,5,1,5,5,6,trimestral,Radio/TV,,valida
+E0504,,0,19,RM,4,5,7,2,6,4,4,3,semanal o más,Email/WhatsApp,,valida
+E0505,,0,27,RM,5,4,5,5,4,6,1,1,mensual,Recomendación,,valida
+E0506,,0,29,RM,6,3,5,3,3,7,5,1,mensual,Recomendación,,valida
+E0507,,0,49,Valparaíso,4,5,4,7,2,2,6,4,trimestral,Radio/TV,,valida
+E0508,,0,33,Valparaíso,6,5,7,2,7,2,2,5,semanal o más,TikTok,,valida
+E0509,,0,29,RM,4,5,5,7,7,4,4,6,semanal o más,Radio/TV,,valida
+E0510,,0,20,RM,3,7,3,7,3,4,6,5,mensual,Vía pública,,valida
+E0511,,0,18,RM,4,6,2,4,2,3,4,6,trimestral,Recomendación,,valida
+E0512,,0,47,RM,3,5,7,1,7,4,3,4,mensual,Instagram,,valida
+E0513,,0,34,RM,1,7,4,6,2,3,5,5,1-2 veces al año,Email/WhatsApp,,valida
+E0514,,0,35,RM,3,6,6,2,7,4,4,3,semanal o más,Vía pública,,valida
+E0515,,0,24,RM,3,7,4,6,3,2,4,6,mensual,Google,,valida
+E0516,,0,27,RM,3,4,3,7,1,3,6,5,trimestral,Vía pública,,valida
+E0517,,0,25,RM,3,7,5,7,5,3,5,7,mensual,Google,,valida
+E0518,,0,26,RM,4,4,7,2,7,5,2,4,semanal o más,Radio/TV,,valida
+E0519,,0,36,RM,3,5,3,6,3,3,5,7,trimestral,Google,,valida
+E0520,,0,18,RM,1,7,3,6,4,3,5,4,mensual,Google,,valida
+E0521,,0,30,RM,4,4,1,4,2,3,3,6,trimestral,Radio/TV,,valida
+E0522,,0,41,RM,2,6,3,7,6,3,5,5,mensual,Recomendación,,valida
+E0523,,0,35,RM,3,5,3,7,2,3,3,5,trimestral,Email/WhatsApp,,valida
+E0524,,0,36,RM,5,4,7,1,7,4,3,3,semanal o más,Vía pública,,valida
+E0525,,0,24,RM,3,7,3,7,5,2,5,7,mensual,Vía pública,,valida
+E0526,,0,33,Valparaíso,3,6,3,6,4,3,7,6,mensual,Instagram,,valida
+E0527,,0,18,RM,6,1,2,4,5,7,5,3,mensual,Email/WhatsApp,,valida
+E0528,,0,41,RM,2,7,3,6,4,4,5,6,mensual,TikTok,,valida
+E0529,,0,38,RM,3,6,2,7,3,1,3,6,trimestral,Recomendación,,valida
+E0530,,0,35,RM,5,5,1,6,3,4,3,6,trimestral,Vía pública,,valida
+E0531,,0,35,RM,6,6,2,4,2,3,3,4,trimestral,Email/WhatsApp,,valida
+E0532,,0,24,RM,3,4,2,5,3,4,5,3,trimestral,Radio/TV,,valida
+E0533,,0,32,RM,6,4,4,3,3,5,3,1,mensual,TikTok,,valida
+E0534,,0,33,RM,3,5,3,7,2,2,3,5,mensual,Vía pública,,valida
+E0535,,0,35,RM,4,6,1,5,1,1,3,5,trimestral,Radio/TV,,valida
+E0536,,0,35,RM,4,2,7,2,7,4,5,5,semanal o más,Radio/TV,,valida
+E0537,,0,27,RM,7,3,5,4,3,7,3,3,mensual,Recomendación,,valida
+E0538,,0,30,Valparaíso,7,3,5,1,5,7,3,1,mensual,TikTok,,valida
+E0539,,0,30,Valparaíso,4,7,7,4,7,4,2,3,trimestral,Email/WhatsApp,,valida
+E0540,,0,30,RM,4,4,6,1,7,5,3,3,semanal o más,Vía pública,,valida
+E0541,,0,18,RM,3,6,6,1,6,3,3,3,semanal o más,Google,,valida
+E0542,,0,40,RM,7,5,1,5,3,1,2,5,trimestral,TikTok,,valida
+E0543,,0,27,RM,3,4,2,7,4,2,4,7,mensual,Google,,valida
+E0544,,0,32,RM,7,4,2,4,3,6,4,2,mensual,Radio/TV,,valida
+E0545,,0,36,RM,4,7,2,6,1,4,4,5,trimestral,Radio/TV,,valida
+E0546,,0,23,RM,4,4,3,2,4,7,2,2,trimestral,Recomendación,,valida
+E0547,,0,52,RM,3,6,3,5,2,2,4,6,trimestral,Vía pública,,valida
+E0548,,0,27,RM,4,4,7,3,7,5,4,4,semanal o más,Google,,valida
+E0549,,0,45,Valparaíso,3,5,1,6,4,6,4,6,trimestral,Vía pública,,valida
+E0550,,0,33,RM,2,6,1,6,2,3,4,7,mensual,Recomendación,,valida
+E0551,,0,34,RM,7,1,3,4,3,6,4,1,mensual,Recomendación,,valida
+E0552,,0,25,Valparaíso,3,7,7,1,7,5,3,4,semanal o más,Radio/TV,,valida
+E0553,,0,43,Valparaíso,5,5,1,7,1,3,4,6,mensual,Recomendación,,valida
+E0554,,0,31,RM,3,6,1,6,5,4,4,5,mensual,TikTok,,valida
+E0555,,0,42,RM,6,3,5,2,6,7,2,3,mensual,Radio/TV,,valida
+E0556,,0,19,RM,1,6,3,7,5,3,4,4,mensual,Radio/TV,,valida
+E0557,,0,32,Valparaíso,6,5,7,1,6,3,3,5,semanal o más,Vía pública,,valida
+E0558,,0,36,RM,4,5,2,6,1,2,5,4,1-2 veces al año,Google,,valida
+E0559,,0,49,Valparaíso,3,3,3,7,2,2,4,4,mensual,Email/WhatsApp,,valida
+E0560,,0,35,RM,3,4,7,3,7,5,4,4,semanal o más,Radio/TV,,valida
+E0561,,0,35,RM,3,6,2,7,3,3,4,5,trimestral,Radio/TV,,valida
+E0562,,0,42,RM,7,3,5,2,4,7,2,2,mensual,TikTok,,valida
+E0563,,0,23,RM,6,3,3,7,3,4,5,4,trimestral,TikTok,,valida
+E0564,,0,18,RM,7,2,5,4,6,6,3,1,mensual,Vía pública,,valida
+E0565,,0,30,Valparaíso,4,5,3,5,1,3,4,5,mensual,TikTok,,valida
+E0566,,0,36,RM,4,5,4,2,6,4,4,6,semanal o más,Recomendación,,valida
+E0567,,0,21,Valparaíso,7,2,3,3,4,6,4,4,trimestral,Instagram,,valida
+E0568,,0,26,RM,4,6,2,7,4,3,6,5,1-2 veces al año,Instagram,,valida
+E0569,,0,36,RM,4,5,7,3,6,3,2,4,mensual,Instagram,,valida
+E0570,,0,18,RM,6,2,3,2,4,5,2,2,mensual,Email/WhatsApp,,valida
+E0571,,0,32,Valparaíso,3,5,7,4,7,5,3,2,semanal o más,Google,,valida
+E0572,,0,29,RM,7,2,4,1,4,7,3,1,mensual,TikTok,,valida
+E0573,,0,25,RM,3,4,7,1,6,3,5,5,semanal o más,TikTok,,valida
+E0574,,0,41,RM,5,4,2,7,3,3,4,5,semanal o más,Instagram,,valida
+E0575,,0,36,Valparaíso,4,6,1,6,3,5,4,5,trimestral,Radio/TV,,valida
+E0576,,0,33,RM,6,2,6,5,5,6,4,2,mensual,Radio/TV,,valida
+E0577,,0,43,RM,5,4,7,3,7,4,3,4,semanal o más,Vía pública,,valida
+E0578,,0,26,RM,4,5,4,7,5,3,4,7,mensual,Radio/TV,,valida
+E0579,,0,41,RM,3,5,3,5,2,3,3,6,mensual,Instagram,,valida
+E0580,,0,39,RM,7,4,5,4,2,6,4,1,mensual,Radio/TV,,valida
+E0581,,0,30,RM,2,6,6,4,7,2,3,6,1-2 veces al año,Instagram,,valida
+E0582,,0,34,Valparaíso,4,5,7,2,7,6,2,3,semanal o más,TikTok,,valida
+E0583,,0,31,RM,2,6,1,5,2,3,6,4,trimestral,TikTok,,valida
+E0584,,0,34,RM,3,5,6,3,7,4,4,3,semanal o más,Email/WhatsApp,,valida
+E0585,,0,38,Valparaíso,3,7,1,7,3,2,5,6,semanal o más,Instagram,,valida
+E0586,,0,30,RM,7,2,3,2,4,7,2,1,mensual,TikTok,,valida
+E0587,,0,23,Valparaíso,5,5,7,1,7,6,3,3,semanal o más,Recomendación,,valida
+E0588,,0,32,RM,4,5,7,2,7,5,4,5,semanal o más,Instagram,,valida
+E0589,,0,49,RM,4,4,2,6,1,2,4,7,trimestral,TikTok,,valida
+E0590,,0,36,RM,4,4,4,5,1,2,4,5,trimestral,TikTok,,valida
+E0591,,0,32,Valparaíso,4,5,3,7,3,4,3,7,mensual,Email/WhatsApp,,valida
+E0592,,0,30,RM,4,6,7,3,7,4,2,3,semanal o más,Radio/TV,,valida
+E0593,,0,31,Valparaíso,2,7,3,7,4,3,3,6,mensual,Google,,valida
+E0594,,0,40,Valparaíso,5,4,1,7,1,3,4,4,1-2 veces al año,Instagram,,valida
+E0595,,0,21,RM,7,4,3,4,2,6,2,2,mensual,Instagram,,valida
+E0596,,0,48,RM,4,5,7,2,7,4,3,3,semanal o más,Email/WhatsApp,,valida
+E0597,,0,48,RM,2,6,7,1,7,7,3,3,semanal o más,Email/WhatsApp,,valida
+E0598,,0,34,Valparaíso,6,2,5,2,3,7,3,1,mensual,Email/WhatsApp,,valida
+E0599,,0,24,RM,7,4,4,3,4,7,4,1,mensual,Vía pública,,valida

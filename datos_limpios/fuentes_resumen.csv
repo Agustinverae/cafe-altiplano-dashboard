@@ -1,0 +1,10 @@
+﻿clave,gasto_2_anios,%_conversiones_last_click,CPA_last_click,%_recompras_en_su_credito,clientes_CRM,CLV_prom,CAC_promedio,CAC_marginal,CLV/CAC_promedio,CLV/CAC_marginal,veredicto
+meta_ads,5364000.0,0.001705341372799805,191571.42857142858,0.0,172.0,81549.7411090005,31186.04651162791,71441.57128726863,2.6149432272088156,1.1414886268540572,Trae clientes con rentabilidad marginal justa. Mantener y optimizar
+via_publica,3883000.0,0.0,,,,,,,,,Sin evidencia de efecto e invisible al último clic. Validar con un experimento geográfico antes de invertir
+tiktok_ads,3150000.0,0.0010962908825141605,175000.0,0.0,111.0,71939.66691385541,28378.37837837838,97651.7660303016,2.5350168341072856,0.7366960152213975,"Trae clientes, pero el peso extra no se recupera (CLV/CAC marginal bajo 1). Reducir"
+influencers,2203000.0,0.0003654302941713868,367166.6666666667,0.0,44.0,90174.92452797318,50068.181818181816,139933.9188699747,1.8010425234819882,0.6444107708565132,"Trae clientes, pero el peso extra no se recupera (CLV/CAC marginal bajo 1). Reducir"
+google_maps_local,1907000.0,0.0012181009805712893,95350.0,0.0,98.0,131666.17827606967,19459.183673469386,27019.42789034564,6.766274499766559,4.873018733424609,Trae clientes valiosos y rentables. Escalar hasta saturar
+push_email_app,1084000.0,0.2374078811133443,278.0913288866085,0.9994869163673679,24.0,81696.92853345755,45166.666666666664,,1.8087880856116065,,Se lleva el crédito con más de 90 % de recompras y no adquiere. Su valor en retención se mide con un holdout
+directo,0.0,0.34947317132590294,,0.9508539560822586,644.0,103503.97526161367,,,,,"Se lleva el crédito porque captura recompras y demanda que ya existe, sin gasto"
+google_search_marca,0.0,0.31104208538887873,,0.9136479342079499,,,,,,,"Se lleva el crédito porque captura recompras y demanda que ya existe, sin gasto"
+organico,0.0,0.09769169864181741,,0.9369259032455604,862.0,101144.37383751395,,,,,"Se lleva el crédito porque captura recompras y demanda que ya existe, sin gasto"

@@ -1,0 +1,8 @@
+﻿medida,Duplicar el descuento a los socios (10 % → 20 %),Inscribir a todos los no socios (0 % → 10 %)
+venta bruta afectada 2025 (CLP),85926700.0,69299370.0
+margen anual hoy (CLP),46363149.5097355,44300546.945911795
+"margen anual con la medida, sin cambio de conducta (CLP)",37744449.5097355,37370609.945911795
+pérdida de margen si la conducta no cambia (CLP),-8618700.0,-6929937.0
+alza de frecuencia necesaria para no perder,0.2283435077726319,0.18543815608120973
+alza de frecuencia medida con el 10 % actual (DiD),0.04172174996592334,0.04172174996592334
+límite superior del IC90 del alza medida,0.08805827659226695,0.08805827659226695
