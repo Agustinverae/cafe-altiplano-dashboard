@@ -217,8 +217,6 @@ hr {{ border-color: var(--line) !important; }}
 .franja svg {{ width:26px; height:26px; color: var(--accent); flex:none; }}
 .franja .tt {{ font-family:{TIT}; font-weight:400; font-size: clamp(1.05rem, 1.5vw, 1.35rem); line-height:1.2; color: var(--ink); }}
 .franja .tt em {{ font-style:normal; color: var(--accent); }}
-@media (max-width: 1500px) {{ .franja .sub {{ display:none; }} }}
-.franja .sub {{ margin-left:auto; font-family:{ETQ}; font-size:.82rem; color: var(--muted); white-space:nowrap; }}
 .cap.comp {{ margin:.35rem 0 .6rem; }}
 .cap.comp h2 {{ font-size: clamp(1.25rem, 2vw, 1.7rem); }}
 .kpis.comp {{ margin:.2rem 0 .7rem; gap:.9rem; }}
@@ -602,7 +600,7 @@ if PRES:
     c_fr, c_ct = st.columns([3, 2], vertical_alignment="center", gap="small")
     with c_fr:
         st.markdown(f"<div class='franja'>{GRANO}<div class='tt'>¿Altiplano+ genera compras o <em>premia a quienes ya compraban?</em></div>"
-                    "<div class='sub'>Caso 7A, Grupo 7A</div></div>", unsafe_allow_html=True)
+                    "</div>", unsafe_allow_html=True)
     with c_ct:
         controles(False)
 else:
